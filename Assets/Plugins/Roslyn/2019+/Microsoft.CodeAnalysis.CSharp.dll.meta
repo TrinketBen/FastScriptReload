@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: d6735e228345465e8013c952e3139018
+guid: aa900f3e8ecf37343bb158cd68e5718d
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -10,7 +10,7 @@ PluginImporter:
   isPreloaded: 0
   isOverridable: 0
   isExplicitlyReferenced: 1
-  validateReferences: 0
+  validateReferences: 1
   platformData:
   - first:
       : Any
@@ -37,7 +37,7 @@ PluginImporter:
   - first:
       Editor: Editor
     second:
-      enabled: 0
+      enabled: 1
       settings:
         CPU: AnyCPU
         DefaultValueInitialized: true
